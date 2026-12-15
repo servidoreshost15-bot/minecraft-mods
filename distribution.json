@@ -1,0 +1,1368 @@
+{
+  "version": "1.0.0",
+  "rss": "",
+  "servers": [
+    {
+      "id": "EvoGenesisRP-1.20.1",
+      "name": "EvoGenesisRP",
+      "description": "Servidor oficial de EvoGenesisRP (Minecraft 1.20.1 - Forge 47.4.28)",
+      "icon": null,
+      "version": "1.0.0",
+      "address": "evogenesisrp.dat.gg",
+      "minecraftVersion": "1.20.1",
+      "mainServer": true,
+      "autoconnect": true,
+      "modules": [
+        {
+          "id": "net.minecraftforge:lowcodelanguage:1.20.1-47.4.28",
+          "name": "Minecraft Forge (lowcodelanguage)",
+          "type": "ForgeHosted",
+          "classpath": true,
+          "artifact": {
+            "size": 7394,
+            "MD5": "47e6805885dfb295beba801e763c3435",
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/repo/lib/net/minecraftforge/lowcodelanguage/1.20.1-47.4.28/lowcodelanguage-1.20.1-47.4.28.jar"
+          },
+          "subModules": [
+            {
+              "id": "1.20.1-47.4.28",
+              "name": "Minecraft Forge (version.json)",
+              "type": "VersionManifest",
+              "artifact": {
+                "size": 16629,
+                "MD5": "384e730fa46ecdc3552876d65094cc2b",
+                "url": "https://servidoreshost15-bot.github.io/minecraft-mods/repo/versions/1.20.1-forge-47.4.28/1.20.1-forge-47.4.28.json"
+              }
+            },
+            {
+              "id": "net.minecraftforge:fmlcore:1.20.1-47.4.28",
+              "name": "Minecraft Forge (fmlcore)",
+              "type": "Library",
+              "classpath": true,
+              "artifact": {
+                "size": 118908,
+                "MD5": "30df1efd5e51e01c88f71eb63caedbfb",
+                "url": "https://servidoreshost15-bot.github.io/minecraft-mods/repo/lib/net/minecraftforge/fmlcore/1.20.1-47.4.28/fmlcore-1.20.1-47.4.28.jar"
+              },
+              "subModules": []
+            },
+            {
+              "id": "net.minecraftforge:javafmllanguage:1.20.1-47.4.28",
+              "name": "Minecraft Forge (javafmllanguage)",
+              "type": "Library",
+              "classpath": true,
+              "artifact": {
+                "size": 16850,
+                "MD5": "e60d0defc73d4c52edec80c13766ba88",
+                "url": "https://servidoreshost15-bot.github.io/minecraft-mods/repo/lib/net/minecraftforge/javafmllanguage/1.20.1-47.4.28/javafmllanguage-1.20.1-47.4.28.jar"
+              },
+              "subModules": []
+            },
+            {
+              "id": "net.minecraftforge:mclanguage:1.20.1-47.4.28",
+              "name": "Minecraft Forge (mclanguage)",
+              "type": "Library",
+              "classpath": true,
+              "artifact": {
+                "size": 4994,
+                "MD5": "afa8e7c5828b003340a18bdbf1c2daf1",
+                "url": "https://servidoreshost15-bot.github.io/minecraft-mods/repo/lib/net/minecraftforge/mclanguage/1.20.1-47.4.28/mclanguage-1.20.1-47.4.28.jar"
+              },
+              "subModules": []
+            },
+            {
+              "id": "net.minecraftforge:forge:1.20.1-47.4.28:universal",
+              "name": "Minecraft Forge (universal jar)",
+              "type": "Library",
+              "classpath": false,
+              "artifact": {
+                "size": 2517355,
+                "MD5": "27d8f613d87e7cf84dcaad1fdfdb94dc",
+                "url": "https://servidoreshost15-bot.github.io/minecraft-mods/repo/lib/net/minecraftforge/forge/1.20.1-47.4.28/forge-1.20.1-47.4.28-universal.jar"
+              },
+              "subModules": []
+            },
+            {
+              "id": "net.minecraftforge:forge:1.20.1-47.4.28:client",
+              "name": "Minecraft Forge (client jar)",
+              "type": "Library",
+              "classpath": false,
+              "artifact": {
+                "size": 4848997,
+                "MD5": "75f4c350e4a59847e1a410b21dc35508",
+                "url": "https://servidoreshost15-bot.github.io/minecraft-mods/repo/lib/net/minecraftforge/forge/1.20.1-47.4.28/forge-1.20.1-47.4.28-client.jar"
+              },
+              "subModules": []
+            },
+            {
+              "id": "net.minecraft:client:1.20.1-20230612.114412:srg",
+              "name": "Minecraft Forge (client srg)",
+              "type": "Library",
+              "classpath": false,
+              "artifact": {
+                "size": 18842082,
+                "MD5": "8bfacfba4f54cda741019756165c5ecf",
+                "url": "https://servidoreshost15-bot.github.io/minecraft-mods/repo/lib/net/minecraft/client/1.20.1-20230612.114412/client-1.20.1-20230612.114412-srg.jar"
+              },
+              "subModules": []
+            },
+            {
+              "id": "net.minecraft:client:1.20.1-20230612.114412:slim",
+              "name": "Minecraft Forge (client slim)",
+              "type": "Library",
+              "classpath": false,
+              "artifact": {
+                "size": 12592249,
+                "MD5": "28edebec7b5a007bc9961ee9bab4d764",
+                "url": "https://servidoreshost15-bot.github.io/minecraft-mods/repo/lib/net/minecraft/client/1.20.1-20230612.114412/client-1.20.1-20230612.114412-slim.jar"
+              },
+              "subModules": []
+            },
+            {
+              "id": "net.minecraft:client:1.20.1-20230612.114412:extra",
+              "name": "Minecraft Forge (client extra)",
+              "type": "Library",
+              "classpath": false,
+              "artifact": {
+                "size": 10436626,
+                "MD5": "da6bb1a2c23108392fd6c103da40867c",
+                "url": "https://servidoreshost15-bot.github.io/minecraft-mods/repo/lib/net/minecraft/client/1.20.1-20230612.114412/client-1.20.1-20230612.114412-extra.jar"
+              },
+              "subModules": []
+            },
+            {
+              "id": "cpw.mods:securejarhandler:2.1.10",
+              "name": "Minecraft Forge (securejarhandler)",
+              "type": "Library",
+              "artifact": {
+                "size": 88749,
+                "MD5": "d9ff48d1c68388270388b803fa42611e",
+                "url": "https://servidoreshost15-bot.github.io/minecraft-mods/repo/lib/cpw/mods/securejarhandler/2.1.10/securejarhandler-2.1.10.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm:9.9.1",
+              "name": "Minecraft Forge (asm)",
+              "type": "Library",
+              "artifact": {
+                "size": 126252,
+                "MD5": "1888ad1f49038441bb2d12aa6dffe396",
+                "url": "https://servidoreshost15-bot.github.io/minecraft-mods/repo/lib/org/ow2/asm/asm/9.9.1/asm-9.9.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-commons:9.9.1",
+              "name": "Minecraft Forge (asm-commons)",
+              "type": "Library",
+              "artifact": {
+                "size": 75010,
+                "MD5": "7e0ef716c43d92d29e666f820df24e2c",
+                "url": "https://servidoreshost15-bot.github.io/minecraft-mods/repo/lib/org/ow2/asm/asm-commons/9.9.1/asm-commons-9.9.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-tree:9.9.1",
+              "name": "Minecraft Forge (asm-tree)",
+              "type": "Library",
+              "artifact": {
+                "size": 51963,
+                "MD5": "7eb17cd0d09b03fbe473e51edfc6e4d2",
+                "url": "https://servidoreshost15-bot.github.io/minecraft-mods/repo/lib/org/ow2/asm/asm-tree/9.9.1/asm-tree-9.9.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-util:9.9.1",
+              "name": "Minecraft Forge (asm-util)",
+              "type": "Library",
+              "artifact": {
+                "size": 94643,
+                "MD5": "fd4d359daf227302ab9cefd36476ca72",
+                "url": "https://servidoreshost15-bot.github.io/minecraft-mods/repo/lib/org/ow2/asm/asm-util/9.9.1/asm-util-9.9.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-analysis:9.9.1",
+              "name": "Minecraft Forge (asm-analysis)",
+              "type": "Library",
+              "artifact": {
+                "size": 35170,
+                "MD5": "68bd4a0266ad181cfca3f1603401ca68",
+                "url": "https://servidoreshost15-bot.github.io/minecraft-mods/repo/lib/org/ow2/asm/asm-analysis/9.9.1/asm-analysis-9.9.1.jar"
+              }
+            },
+            {
+              "id": "net.minecraftforge:accesstransformers:8.0.4",
+              "name": "Minecraft Forge (accesstransformers)",
+              "type": "Library",
+              "artifact": {
+                "size": 77756,
+                "MD5": "f0d3533f9437ba4428eaee9f28f7ecd9",
+                "url": "https://servidoreshost15-bot.github.io/minecraft-mods/repo/lib/net/minecraftforge/accesstransformers/8.0.4/accesstransformers-8.0.4.jar"
+              }
+            },
+            {
+              "id": "org.antlr:antlr4-runtime:4.9.1",
+              "name": "Minecraft Forge (antlr4-runtime)",
+              "type": "Library",
+              "artifact": {
+                "size": 337868,
+                "MD5": "0dcc4b860d5d8d2852ab94d58c56ca2d",
+                "url": "https://servidoreshost15-bot.github.io/minecraft-mods/repo/lib/org/antlr/antlr4-runtime/4.9.1/antlr4-runtime-4.9.1.jar"
+              }
+            },
+            {
+              "id": "net.minecraftforge:eventbus:6.2.33",
+              "name": "Minecraft Forge (eventbus)",
+              "type": "Library",
+              "artifact": {
+                "size": 64014,
+                "MD5": "0b419ea48f46de30ee4e6241e4fdf9d4",
+                "url": "https://servidoreshost15-bot.github.io/minecraft-mods/repo/lib/net/minecraftforge/eventbus/6.2.33/eventbus-6.2.33.jar"
+              }
+            },
+            {
+              "id": "net.minecraftforge:forgespi:7.0.1",
+              "name": "Minecraft Forge (forgespi)",
+              "type": "Library",
+              "artifact": {
+                "size": 29831,
+                "MD5": "bd34d20287dc95201fe9475a8bbc2540",
+                "url": "https://servidoreshost15-bot.github.io/minecraft-mods/repo/lib/net/minecraftforge/forgespi/7.0.1/forgespi-7.0.1.jar"
+              }
+            },
+            {
+              "id": "net.minecraftforge:coremods:5.2.4",
+              "name": "Minecraft Forge (coremods)",
+              "type": "Library",
+              "artifact": {
+                "size": 31872,
+                "MD5": "5295505357ba9b98450c5e3121f82191",
+                "url": "https://servidoreshost15-bot.github.io/minecraft-mods/repo/lib/net/minecraftforge/coremods/5.2.4/coremods-5.2.4.jar"
+              }
+            },
+            {
+              "id": "cpw.mods:modlauncher:10.0.9",
+              "name": "Minecraft Forge (modlauncher)",
+              "type": "Library",
+              "artifact": {
+                "size": 130343,
+                "MD5": "07507d18d72661f8ae6a5da75bbf35be",
+                "url": "https://servidoreshost15-bot.github.io/minecraft-mods/repo/lib/cpw/mods/modlauncher/10.0.9/modlauncher-10.0.9.jar"
+              }
+            },
+            {
+              "id": "net.minecraftforge:unsafe:0.2.0",
+              "name": "Minecraft Forge (unsafe)",
+              "type": "Library",
+              "artifact": {
+                "size": 2834,
+                "MD5": "2d1016ebe4c1a63dd50a59d26bd12db1",
+                "url": "https://servidoreshost15-bot.github.io/minecraft-mods/repo/lib/net/minecraftforge/unsafe/0.2.0/unsafe-0.2.0.jar"
+              }
+            },
+            {
+              "id": "net.minecraftforge:mergetool:1.1.5:api",
+              "name": "Minecraft Forge (mergetool)",
+              "type": "Library",
+              "artifact": {
+                "size": 2572,
+                "MD5": "8df9c5bf87d004ddb884eca99bc2a4b1",
+                "url": "https://servidoreshost15-bot.github.io/minecraft-mods/repo/lib/net/minecraftforge/mergetool/1.1.5/mergetool-1.1.5-api.jar"
+              }
+            },
+            {
+              "id": "com.electronwill.night-config:core:3.6.4",
+              "name": "Minecraft Forge (core)",
+              "type": "Library",
+              "artifact": {
+                "size": 199834,
+                "MD5": "d83ab07267e402131fb93d899a57f5cd",
+                "url": "https://servidoreshost15-bot.github.io/minecraft-mods/repo/lib/com/electronwill/night-config/core/3.6.4/core-3.6.4.jar"
+              }
+            },
+            {
+              "id": "com.electronwill.night-config:toml:3.6.4",
+              "name": "Minecraft Forge (toml)",
+              "type": "Library",
+              "artifact": {
+                "size": 31816,
+                "MD5": "bc95d0709fff2164b01fd09fbc988be8",
+                "url": "https://servidoreshost15-bot.github.io/minecraft-mods/repo/lib/com/electronwill/night-config/toml/3.6.4/toml-3.6.4.jar"
+              }
+            },
+            {
+              "id": "org.apache.maven:maven-artifact:3.8.5",
+              "name": "Minecraft Forge (maven-artifact)",
+              "type": "Library",
+              "artifact": {
+                "size": 58077,
+                "MD5": "ce473b0d9fbfd10fe147f03fe8707d67",
+                "url": "https://servidoreshost15-bot.github.io/minecraft-mods/repo/lib/org/apache/maven/maven-artifact/3.8.5/maven-artifact-3.8.5.jar"
+              }
+            },
+            {
+              "id": "net.jodah:typetools:0.6.3",
+              "name": "Minecraft Forge (typetools)",
+              "type": "Library",
+              "artifact": {
+                "size": 18281,
+                "MD5": "d4a375bf382f726cf1a650ccb38a736c",
+                "url": "https://servidoreshost15-bot.github.io/minecraft-mods/repo/lib/net/jodah/typetools/0.6.3/typetools-0.6.3.jar"
+              }
+            },
+            {
+              "id": "net.minecrell:terminalconsoleappender:1.2.0",
+              "name": "Minecraft Forge (terminalconsoleappender)",
+              "type": "Library",
+              "artifact": {
+                "size": 15977,
+                "MD5": "679363fa893293791e55a21f81342f87",
+                "url": "https://servidoreshost15-bot.github.io/minecraft-mods/repo/lib/net/minecrell/terminalconsoleappender/1.2.0/terminalconsoleappender-1.2.0.jar"
+              }
+            },
+            {
+              "id": "org.jline:jline-reader:3.12.1",
+              "name": "Minecraft Forge (jline-reader)",
+              "type": "Library",
+              "artifact": {
+                "size": 150765,
+                "MD5": "a2e7b012cd9802f83321187409174a94",
+                "url": "https://servidoreshost15-bot.github.io/minecraft-mods/repo/lib/org/jline/jline-reader/3.12.1/jline-reader-3.12.1.jar"
+              }
+            },
+            {
+              "id": "org.jline:jline-terminal:3.12.1",
+              "name": "Minecraft Forge (jline-terminal)",
+              "type": "Library",
+              "artifact": {
+                "size": 211712,
+                "MD5": "3c52be5ab5e3847be6e62269de924cb0",
+                "url": "https://servidoreshost15-bot.github.io/minecraft-mods/repo/lib/org/jline/jline-terminal/3.12.1/jline-terminal-3.12.1.jar"
+              }
+            },
+            {
+              "id": "org.spongepowered:mixin:0.8.5",
+              "name": "Minecraft Forge (mixin)",
+              "type": "Library",
+              "artifact": {
+                "size": 1089277,
+                "MD5": "19b3a2ae9e445a6e626fd7d1648cfcb8",
+                "url": "https://servidoreshost15-bot.github.io/minecraft-mods/repo/lib/org/spongepowered/mixin/0.8.5/mixin-0.8.5.jar"
+              }
+            },
+            {
+              "id": "org.openjdk.nashorn:nashorn-core:15.4",
+              "name": "Minecraft Forge (nashorn-core)",
+              "type": "Library",
+              "artifact": {
+                "size": 2167292,
+                "MD5": "a9b3360e6a486cf62c1952c7816b7d97",
+                "url": "https://servidoreshost15-bot.github.io/minecraft-mods/repo/lib/org/openjdk/nashorn/nashorn-core/15.4/nashorn-core-15.4.jar"
+              }
+            },
+            {
+              "id": "net.minecraftforge:JarJarSelector:0.3.19",
+              "name": "Minecraft Forge (JarJarSelector)",
+              "type": "Library",
+              "artifact": {
+                "size": 17374,
+                "MD5": "2bb6cbe0e6c6fbcd8f92d2e6b1ea678e",
+                "url": "https://servidoreshost15-bot.github.io/minecraft-mods/repo/lib/net/minecraftforge/JarJarSelector/0.3.19/JarJarSelector-0.3.19.jar"
+              }
+            },
+            {
+              "id": "net.minecraftforge:JarJarMetadata:0.3.19",
+              "name": "Minecraft Forge (JarJarMetadata)",
+              "type": "Library",
+              "artifact": {
+                "size": 15895,
+                "MD5": "9633546d299d4282ca68d10582be1c8f",
+                "url": "https://servidoreshost15-bot.github.io/minecraft-mods/repo/lib/net/minecraftforge/JarJarMetadata/0.3.19/JarJarMetadata-0.3.19.jar"
+              }
+            },
+            {
+              "id": "cpw.mods:bootstraplauncher:1.1.2",
+              "name": "Minecraft Forge (bootstraplauncher)",
+              "type": "Library",
+              "artifact": {
+                "size": 8284,
+                "MD5": "48f5255aa337344c467c0150d347813d",
+                "url": "https://servidoreshost15-bot.github.io/minecraft-mods/repo/lib/cpw/mods/bootstraplauncher/1.1.2/bootstraplauncher-1.1.2.jar"
+              }
+            },
+            {
+              "id": "net.minecraftforge:JarJarFileSystems:0.3.19",
+              "name": "Minecraft Forge (JarJarFileSystems)",
+              "type": "Library",
+              "artifact": {
+                "size": 32195,
+                "MD5": "c2be1a88b63eb1b58b00ab6e498cd97d",
+                "url": "https://servidoreshost15-bot.github.io/minecraft-mods/repo/lib/net/minecraftforge/JarJarFileSystems/0.3.19/JarJarFileSystems-0.3.19.jar"
+              }
+            },
+            {
+              "id": "net.minecraftforge:fmlloader:1.20.1-47.4.28",
+              "name": "Minecraft Forge (fmlloader)",
+              "type": "Library",
+              "artifact": {
+                "size": 270955,
+                "MD5": "ed8c927a9604ea95fcd80e155fa09ceb",
+                "url": "https://servidoreshost15-bot.github.io/minecraft-mods/repo/lib/net/minecraftforge/fmlloader/1.20.1-47.4.28/fmlloader-1.20.1-47.4.28.jar"
+              }
+            },
+            {
+              "id": "net.minecraftforge:fmlearlydisplay:1.20.1-47.4.28",
+              "name": "Minecraft Forge (fmlearlydisplay)",
+              "type": "Library",
+              "artifact": {
+                "size": 170512,
+                "MD5": "eb6c9b1a51fc133d55345ed72add8a02",
+                "url": "https://servidoreshost15-bot.github.io/minecraft-mods/repo/lib/net/minecraftforge/fmlearlydisplay/1.20.1-47.4.28/fmlearlydisplay-1.20.1-47.4.28.jar"
+              }
+            }
+          ]
+        },
+        {
+          "id": "net.geforcemods:securitycraft:1.10.1@jar",
+          "name": "SecurityCraft",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 4769715,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/[1.20.1]%20SecurityCraft%20v1.10.1.jar",
+            "MD5": "9299326e13fa4f10c377ea6b26c771f9"
+          }
+        },
+        {
+          "id": "squeek.appleskin:appleskin:2.5.1+mc1.20.1@jar",
+          "name": "AppleSkin",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 47428,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/appleskin-forge-mc1.20.1-2.5.1.jar",
+            "MD5": "dae63cea9c951dda542a4005ceef3953"
+          }
+        },
+        {
+          "id": "dev.architectury:architectury:9.2.14@jar",
+          "name": "Architectury",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 580602,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/architectury-9.2.14-forge.jar",
+            "MD5": "76b40d407b6bf0257dd1dab6d3d395d5"
+          }
+        },
+        {
+          "id": "io.github.foundationgames:automobility:0.4.2+1.20.1-forge@jar",
+          "name": "Automobility",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1054094,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/automobility-0.4.2+1.20.1-forge.jar",
+            "MD5": "fb16b053cc0eda55bb287c1aa926dcb5"
+          }
+        },
+        {
+          "id": "generated.forgemod:automodpack:4.0.7@jar",
+          "name": "AutoModpack",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 15472418,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/automodpack-mc1.20.1-forge-4.0.7.jar",
+            "MD5": "074921fd596abc187cf0dde358112fb2"
+          }
+        },
+        {
+          "id": "me.treyruffy:betterf3:7.0.2@jar",
+          "name": "BetterF3",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 468517,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/BetterF3-7.0.2-Forge-1.20.1.jar",
+            "MD5": "7411ae023390cf6b148f05a6b685279f"
+          }
+        },
+        {
+          "id": "com.jtorleonstudios:bettervillage:3.3.1@jar",
+          "name": "Better village",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 2612506,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/bettervillage-forge-1.20.1-3.3.1-all.jar",
+            "MD5": "7d46cc7c55571ae66cd40c5dcbc27014"
+          }
+        },
+        {
+          "id": "net.unusual:block_factorys_bosses:2.1.2@jar",
+          "name": "Bosses'Rise",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 23963009,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/block_factorys_bosses-2.1.2-forge-1.20.1.jar",
+            "MD5": "117796c2e5a8e74b16b185f679900b62"
+          }
+        },
+        {
+          "id": "com.yori3o:boss_checklist:5.2.0@jar",
+          "name": "Boss Checklist",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 877492,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/boss_checklist-forge-5.2.0.jar",
+            "MD5": "d50836c2abc1a4c1c0a01ec86671ff1f"
+          }
+        },
+        {
+          "id": "de.maxhenkel:camera:1.20.1-1.0.20@jar",
+          "name": "Camera Mod",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 299726,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/camera-forge-1.20.1-1.0.20.jar",
+            "MD5": "7f707898d1ed0753a5a5043cbdf806a8"
+          }
+        },
+        {
+          "id": "com.mrcrayfish.furniture:cfm:7.0.0-pre36@jar",
+          "name": "MrCrayfish's Furniture Mod",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 2613393,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/cfm-forge-1.20.1-7.0.0-pre36.jar",
+            "MD5": "faf78627dad9c9c04e7a4fa8992c54dc"
+          }
+        },
+        {
+          "id": "com.mrcrayfish.guns:cgm:1.4.20@jar",
+          "name": "MrCrayfish's Gun Mod",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1706977,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/CGM-Unofficial-1.4.20+Forge+1.20.1.jar",
+            "MD5": "722871033dcdfccbc70a3d4834559f8b"
+          }
+        },
+        {
+          "id": "org.popcraft:chunky:1.3.146@jar",
+          "name": "Chunky",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 341451,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/Chunky-1.3.146.jar",
+            "MD5": "ed46120ac4f30ec8e03f6416e295577c"
+          }
+        },
+        {
+          "id": "dev.dyslexic:cinematic:0.18.30@jar",
+          "name": "Cinematic Interactions",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1314545,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/Cinematic%20Interaction-Forge-1.20.1-0.18.30.jar",
+            "MD5": "da3ed390744728ae3b0c18025c1c5823"
+          }
+        },
+        {
+          "id": "me.shedaniel.clothconfig:cloth_config:11.1.118@jar",
+          "name": "Cloth Config v10 API",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1168391,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/cloth-config-11.1.118-forge.jar",
+            "MD5": "728bdaa093e07f3567640d36c55656ae"
+          }
+        },
+        {
+          "id": "com.natamus:collective:8.11@jar",
+          "name": "Collective",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 661988,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/collective-1.20.1-8.11.jar",
+            "MD5": "aadc3d95f3476a3ff34e2687a2de101d"
+          }
+        },
+        {
+          "id": "team.tnt:collectorsalbum:2.1.4@jar",
+          "name": "Collector's Album",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 2024360,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/collectorsalbum-forge-1.20.1-2.1.4.jar",
+            "MD5": "5e610ffa1cf9366b94cd30a47e6be44c"
+          }
+        },
+        {
+          "id": "com.darkere:commandalias:3.0@jar",
+          "name": "Command Alias",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 9313,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/commandalias-3.0.jar",
+            "MD5": "959febcef022cce39129a600ee4f1fb8"
+          }
+        },
+        {
+          "id": "dev.toma:configuration:3.1.1@jar",
+          "name": "Configuration",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 439726,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/configuration-forge-3.1.1-1.20.1.jar",
+            "MD5": "ffe9ae7c8ef6cf6d44eb5b081ca830c6"
+          }
+        },
+        {
+          "id": "lain.mods.cos.init:cosmeticarmorreworked:1.20.1-v1a@jar",
+          "name": "CosmeticArmorReworked",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 88752,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/cosmeticarmorreworked-1.20.1-v1a.jar",
+            "MD5": "2454075e9a25cbadc0fce66502e3261d"
+          }
+        },
+        {
+          "id": "team.creative:creativecore:2.12.42@jar",
+          "name": "CreativeCore",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1144767,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/CreativeCore_FORGE_v2.12.42_mc1.20.1.jar",
+            "MD5": "d710da2fa2ca49cc560a444de501b5e2"
+          }
+        },
+        {
+          "id": "noppes.npcs:customnpcs:1.20.1.20260711@jar",
+          "name": "Custom NPCs",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 10873769,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/CustomNPCs-1.20.1-GBPort-Unofficial-1.20.1.20260711.jar",
+            "MD5": "3875c7b5f671470fb966482fb1d1500a"
+          }
+        },
+        {
+          "id": "lekavar.lma:drinkbeer:1.0.5@jar",
+          "name": "Drink Beer Refill",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1520963,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/drinkbeer-refill-1.20.1-1.0.5.jar",
+            "MD5": "700a9178b07fc018fe3d60b20259f57e"
+          }
+        },
+        {
+          "id": "de.markusbordihn.easynpc.bundle:easy_npc_bundle:7.21.0@jar",
+          "name": "Easy NPC: Bundle",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 25442,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/easy_npc_bundle-forge-1.20.1-7.21.0.jar",
+            "MD5": "b02f7030b4dca1d6c80c21609070f4cb"
+          }
+        },
+        {
+          "id": "de.markusbordihn.easynpc.configui:easy_npc_config_ui:7.21.0@jar",
+          "name": "Easy NPC: Config UI",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1151978,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/easy_npc_config_ui-forge-1.20.1-7.21.0.jar",
+            "MD5": "4f434fa1f10f3cd86507dd00617a2fd9"
+          }
+        },
+        {
+          "id": "de.markusbordihn.easynpc:easy_npc:7.21.0@jar",
+          "name": "Easy NPC",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 3125455,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/easy_npc-forge-1.20.1-7.21.0.jar",
+            "MD5": "e4f0ba7f0e28c6cec21a75829230ae0f"
+          }
+        },
+        {
+          "id": "generated.forgemod:eatinganimation:5.1.0@jar",
+          "name": "Eating Animation",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 294792,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/eatinganimation-1.20.1-5.1.0.jar",
+            "MD5": "fed01f18bc67d277e1ae9d4694d18659"
+          }
+        },
+        {
+          "id": "nl.requios:effortlessbuilding:3.10@jar",
+          "name": "Effortless Building",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 2285317,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/effortlessbuilding-1.20.1-3.10.jar",
+            "MD5": "a57660341d13ed1cc5d4f1dae9f79e20"
+          }
+        },
+        {
+          "id": "me.jellysquid.mods.sodium.client:embeddium:0.3.31+mc1.20.1@jar",
+          "name": "Embeddium",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1320675,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/embeddium-0.3.31+mc1.20.1.jar",
+            "MD5": "1dfb2ee49ce9ad5d484ff3eea0d628b7"
+          }
+        },
+        {
+          "id": "strm.emfcompat.core:emf_compat_core:2.4.0@jar",
+          "name": "EMF Compat: Core",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 184060,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/emf_compat_core_forge_1.20.1_2.4.0.jar",
+            "MD5": "6747bbce08caffdf4f03ea646a945a2f"
+          }
+        },
+        {
+          "id": "io.github.kosmx.emotes:emotecraft:2.2.7-b.build.50@jar",
+          "name": "Emotecraft",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 680255,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/emotecraft-for-MC1.20.1-2.2.7-b.build.50-forge.jar",
+            "MD5": "636c62379cd7c5201a70fd457808e331"
+          }
+        },
+        {
+          "id": "traben.entity_model_features:entity_model_features:3.3.12@jar",
+          "name": "Entity Model Features",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 840669,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/entity_model_features-3.3.12-1.20.1-forge.jar",
+            "MD5": "90ff1d598cd44db0a54697c9db30b582"
+          }
+        },
+        {
+          "id": "traben.entity_texture_features:entity_texture_features:7.2.6@jar",
+          "name": "Entity Texture Features",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 999570,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/entity_texture_features-7.2.6-1.20.1-forge.jar",
+            "MD5": "656c1aa1b7f5444ac4483222fbcd7bd9"
+          }
+        },
+        {
+          "id": "net.mcreator.fazroleplayplus:faz_roleplay_plus:2.4@jar",
+          "name": "Faz Roleplay Plus",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 700041,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/FazRoleplayClothes-1.20.1-2.4.jar",
+            "MD5": "1af1edbef6c3f9780dbd7d8dddc12fe2"
+          }
+        },
+        {
+          "id": "malte0811.ferritecore:ferritecore:6.0.1@jar",
+          "name": "Ferrite Core",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 123034,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/ferritecore-6.0.1-forge.jar",
+            "MD5": "f52f538207a4829d7060550092ce2383"
+          }
+        },
+        {
+          "id": "io.github.flemmli97:flan:1.20.1-1.11.16@jar",
+          "name": "Flan",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 894692,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/flan-1.20.1-1.11.16-forge.jar",
+            "MD5": "cd07d24459d31323bcca16eac14a4b71"
+          }
+        },
+        {
+          "id": "com.mrcrayfish:framework:0.8.0@jar",
+          "name": "Framework",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 383868,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/framework-forge-1.20.1-0.8.0.jar",
+            "MD5": "6d9a54cd004b15028673b309243e07a2"
+          }
+        },
+        {
+          "id": "dev.ftb.mods:ftbchunks:2001.3.8@jar",
+          "name": "FTB Chunks",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1159043,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/ftb-chunks-forge-2001.3.8.jar",
+            "MD5": "c9c17e13f616fd5ff2f83429e7ae512d"
+          }
+        },
+        {
+          "id": "dev.ftb.mods:ftbessentials:2001.2.4@jar",
+          "name": "FTB Essentials",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 157732,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/ftb-essentials-forge-2001.2.4.jar",
+            "MD5": "c46c0af33a0452001e8628075b341eb2"
+          }
+        },
+        {
+          "id": "dev.ftb.mods:ftblibrary:2001.2.13@jar",
+          "name": "FTB Library",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 780558,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/ftb-library-forge-2001.2.13.jar",
+            "MD5": "9de2c76938392445e735a98b352da9d4"
+          }
+        },
+        {
+          "id": "dev.ftb.mods:ftbteams:2001.3.2@jar",
+          "name": "FTB Teams",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 252579,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/ftb-teams-forge-2001.3.2.jar",
+            "MD5": "1c547d6f1b22f461f84c5fb79067b0ec"
+          }
+        },
+        {
+          "id": "fr.madu59:fwa:1.2.31@jar",
+          "name": "Fancy World Animations",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 386623,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/fwa+1.20.1-forge-1.2.31.jar",
+            "MD5": "604f15e6cb7dce2e97a1122b99c5c64f"
+          }
+        },
+        {
+          "id": "com.moepus:gbf:1.0.2@jar",
+          "name": "GeckoBetterFPS",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 118707,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/gbf-1.0.2.jar",
+            "MD5": "d681744edaa5efb812e8e3ca5e90f481"
+          }
+        },
+        {
+          "id": "software.bernie.example:geckolib:4.8.6@jar",
+          "name": "GeckoLib 4",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1045192,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/geckolib-forge-1.20.1-4.8.6.jar",
+            "MD5": "877dcd3bb3e750f285385249690a3e91"
+          }
+        },
+        {
+          "id": "generated.forgemod:gml:4.0.11-all@jar",
+          "name": "Gml",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 11125541,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/gml-4.0.11-all.jar",
+            "MD5": "a21fb78c8d565623de7530893bf6f7ca"
+          }
+        },
+        {
+          "id": "de.keksuccino:justzoom:3.1.0@jar",
+          "name": "Just Zoom",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 355850,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/justzoom_forge_3.1.0_MC_1.20.1.jar",
+            "MD5": "59027f2363737cf1215db657b367832c"
+          }
+        },
+        {
+          "id": "com.github.ysbbbbbb.kaleidoscopetavern:kaleidoscope_tavern:1.2.0-forge+mc1.20.1@jar",
+          "name": "Kaleidoscope Tavern",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1749797,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/kaleidoscopetavern-1.2.0-forge+mc1.20.1.jar",
+            "MD5": "0506ce34dc99a14eb1c07bea08bbd376"
+          }
+        },
+        {
+          "id": "de.keksuccino:konkrete:1.8.0@jar",
+          "name": "Konkrete",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 625185,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/konkrete_forge_1.8.0_MC_1.20-1.20.1.jar",
+            "MD5": "d69107c593e361e1b7b96733250bd098"
+          }
+        },
+        {
+          "id": "com.jtorleonstudios:libraryferret:4.0.0@jar",
+          "name": "Library ferret",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 190536,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/libraryferret-forge-1.20.1-4.0.0.jar",
+            "MD5": "68ba05aaf09f053934537af691e959df"
+          }
+        },
+        {
+          "id": "dev.worldgen:lithostitched:1.4.12@jar",
+          "name": "Lithostitched",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 480788,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/lithostitched-forge-1.20.1-1.4.12.jar",
+            "MD5": "9459f7128b85631020a59e6447ed21a7"
+          }
+        },
+        {
+          "id": "me.lucko.luckperms.forge.loader:luckperms:5.4.102@jar",
+          "name": "LuckPerms",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1398478,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/LuckPerms-Forge-5.4.102.jar",
+            "MD5": "1f1d23fbf1b5ab2a1b28054a278cfa19"
+          }
+        },
+        {
+          "id": "pepjebs.mapatlases:map_atlases:1.20-6.0.17@jar",
+          "name": "Map Atlases",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 738103,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/map_atlases-1.20-6.0.17.jar",
+            "MD5": "6c08147111af286e8de58d5c650ad5c5"
+          }
+        },
+        {
+          "id": "com.mcwbridges.kikoz:mcwbridges:3.1.2@jar",
+          "name": "Macaw's Bridges",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 693579,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/mcw-bridges-3.1.2-mc1.20.1forge.jar",
+            "MD5": "78af63fce71f5739ed3595012880d502"
+          }
+        },
+        {
+          "id": "com.mcwdoors.kikoz:mcwdoors:1.1.5@jar",
+          "name": "Macaw's Doors",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1246753,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/mcw-doors-1.1.5-mc1.20.1forge.jar",
+            "MD5": "6a8504f9f2a9dd1ebbf0cac848ad2a25"
+          }
+        },
+        {
+          "id": "com.mcwholidays.kikoz:mcwholidays:1.1.2@jar",
+          "name": "Macaw's Holidays",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1054907,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/mcw-holidays-1.1.2-mc1.20.1forge.jar",
+            "MD5": "7505812401ba22572d43689ad540893b"
+          }
+        },
+        {
+          "id": "com.mcwwindows.kikoz:mcwwindows:2.4.2@jar",
+          "name": "Macaw's Windows",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1320692,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/mcw-mcwwindows-2.4.2-mc1.20.1forge.jar",
+            "MD5": "04b5e1a31c4b76b9fdbf8e111ef9ae57"
+          }
+        },
+        {
+          "id": "com.mattupolis.phone:mikasrevs_phone:1.3.11@jar",
+          "name": "MikasRevs Phone",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1609156,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/mikasrevs_phone-1.3.11.jar",
+            "MD5": "e2bfacea2174b3b19b8a09aae402556a"
+          }
+        },
+        {
+          "id": "org.embeddedt.modernfix.forge.init:modernfix:5.28.8+mc1.20.1@jar",
+          "name": "ModernFix",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1045652,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/modernfix-forge-5.28.8-mc1.20.1.jar",
+            "MD5": "e47edc77e82b81a2a1f9157be504e5b6"
+          }
+        },
+        {
+          "id": "net.mehvahdjukaar:moonlight:1.20-2.16.13@jar",
+          "name": "Moonlight Library",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1333837,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/moonlight-1.20-2.16.13-forge.jar",
+            "MD5": "2b386a8800e8396194e492533380b751"
+          }
+        },
+        {
+          "id": "com.github.nyuppo:moremobvariants:1.3.0.1@jar",
+          "name": "More Mob Variants",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 379988,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/moremobvariants-forge+1.20.1-1.3.0.1.jar",
+            "MD5": "97a434757b963366f85571963cb5cf46"
+          }
+        },
+        {
+          "id": "com.supermartijn642:movingelevators:1.4.13@jar",
+          "name": "Moving Elevators",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 332184,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/movingelevators-1.4.13-forge-mc1.20.1.jar",
+            "MD5": "760df0d347bafc91be9e5027c9b57eb3"
+          }
+        },
+        {
+          "id": "com.crispytwig:naturalist:2.0.9@jar",
+          "name": "Naturalist",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 11420588,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/naturalist-2.0.9-forge-1.20.1.jar",
+            "MD5": "2969e885afdd985c4439430daac7a0b2"
+          }
+        },
+        {
+          "id": "vazkii.neat:neat:1.20.1-41-FORGE@jar",
+          "name": "Neat",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 30595,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/Neat-1.20.1-41-FORGE.jar",
+            "MD5": "506cced5f0ddd6104de4d9a05f03a3c3"
+          }
+        },
+        {
+          "id": "lain.mods.skins.init:offlineskins:1.20.1-v1@jar",
+          "name": "OfflineSkins",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 93967,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/offlineskins-1.20.1-v1.jar",
+            "MD5": "501ccc22a90765a4e7665f517c9db545"
+          }
+        },
+        {
+          "id": "dev.kosmx.playeranim:playeranimator:1.0.2-rc1+1.20@jar",
+          "name": "Player Animator",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 181437,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/player-animation-lib-forge-1.0.2-rc1+1.20.jar",
+            "MD5": "46f8554181d4d240075ea4919d01fd01"
+          }
+        },
+        {
+          "id": "dev.ash:pooltable:1.8.0@jar",
+          "name": "Pool Table",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 594779,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/pooltable-forge-1.20.1-1.8.0.jar",
+            "MD5": "d11c3a9e7c8101a3a55da7e8f7c04574"
+          }
+        },
+        {
+          "id": "net.mcreator:prisoners:1.0.0@jar",
+          "name": "Prisoners",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 44780,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/prisoners-1.0.0-forge-1.20.1.jar",
+            "MD5": "3370e8810fb88c97c74e6260d5a5a5fc"
+          }
+        },
+        {
+          "id": "punchy:punchy:3.2b@jar",
+          "name": "Punchy",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 4500972,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/punchy-3.2b-forge-1.20.1.jar",
+            "MD5": "2dd628d5e98e5ce118ffddace7be115b"
+          }
+        },
+        {
+          "id": "punchymoves:punchy_moves:1.0.9b@jar",
+          "name": "Punchy Moves",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1911664,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/punchy-moves-1.0.9b-forge-1.20.1.jar",
+            "MD5": "fcd88166116023d42b98f5bb79e59813"
+          }
+        },
+        {
+          "id": "com.coolerpromc:restrictedinventory:20.1.13@jar",
+          "name": "RestrictedInventory",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 860482,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/restrictedinventory-forge-1.20.1-20.1.13.jar",
+            "MD5": "6813f8f03a575f81793c87611d00c12b"
+          }
+        },
+        {
+          "id": "net.rp:rpessentials:6.2.0@jar",
+          "name": "RpEssentials",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1855505,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/rpessentials-6.2.0-forge-1.20.1.jar",
+            "MD5": "65955f9563c5f4741ffe77b0bd765e9e"
+          }
+        },
+        {
+          "id": "bl4ckscor3.mod:sit:1.3.5@jar",
+          "name": "Sit",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 14510,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/sit-1.20.1-1.3.5.jar",
+            "MD5": "87f16ae5de8125e49f3740a45b3fc1c7"
+          }
+        },
+        {
+          "id": "dev.tr7zw.skinlayers:skinlayers3d:1.11.4@jar",
+          "name": "3d-Skin-Layers",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 2096322,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/skinlayers3d-forge-1.11.4-mc1.20.1.jar",
+            "MD5": "a7c3c852c7082d4021a619218bd2542a"
+          }
+        },
+        {
+          "id": "toni.sodiumextras:sodiumextras:1.0.6@jar",
+          "name": "Sodium Extras",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 438540,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/sodiumextras-forge-1.0.7-1.20.1.jar",
+            "MD5": "823adea3bcfd64dbdbaec46950cf4108"
+          }
+        },
+        {
+          "id": "toni.sodiumoptionsapi:sodiumoptionsapi:1.0.10@jar",
+          "name": "Sodium Options API",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 443978,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/sodiumoptionsapi-forge-1.0.10-1.20.1.jar",
+            "MD5": "75807590ae2648ecdeb855705868ce59"
+          }
+        },
+        {
+          "id": "org.tastytrash.spatialgui.client:spatial_gui:1.13.1@jar",
+          "name": "Spatial GUI",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 990711,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/spatial-gui-1.13.1-1.20.1-forge.jar",
+            "MD5": "504736f9f028d6dbc45f69621098861a"
+          }
+        },
+        {
+          "id": "com.natamus:starterkit:7.3@jar",
+          "name": "Starter Kit",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 185205,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/starterkit-1.20.1-7.3.jar",
+            "MD5": "ec4320cd78d19aa1b534bf0ca5e8cb1d"
+          }
+        },
+        {
+          "id": "com.supermartijn642.configlib:supermartijn642configlib:1.1.8@jar",
+          "name": "SuperMartijn642's Config Library",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 206584,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/supermartijn642configlib-1.1.8-forge-mc1.20.jar",
+            "MD5": "cbece61946d4e059e90806c19dd66082"
+          }
+        },
+        {
+          "id": "com.supermartijn642.core:supermartijn642corelib:1.1.26+b@jar",
+          "name": "SuperMartijn642's Core Lib",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 599964,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/supermartijn642corelib-1.1.26b-forge-mc1.20.1.jar",
+            "MD5": "4d50ce407cb0bede88761d4c387456f2"
+          }
+        },
+        {
+          "id": "andrews.table_top_craft:table_top_craft:1.20.1-6.1.2@jar",
+          "name": "Table Top Craft",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1466790,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/table_top_craft-1.20.1-6.1.2.jar",
+            "MD5": "c7ea90536b7d84af4dc3b9cc134cc3e9"
+          }
+        },
+        {
+          "id": "com.izofar:takesapillage:1.0.3@jar",
+          "name": "It Takes A Pillage",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 3758273,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/takesapillage-1.0.3-1.20.1.jar",
+            "MD5": "df4c3678bd5e37a14bb0a3f65071ea8a"
+          }
+        },
+        {
+          "id": "dev.worldgen:tectonic:3.0.17@jar",
+          "name": "Tectonic",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 322575,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/tectonic-3.0.17-forge-1.20.1.jar",
+            "MD5": "9b621f402383c0d4243a9bf15cd022d2"
+          }
+        },
+        {
+          "id": "strm.touchnmotion:touch_n_motion:1.0.5@jar",
+          "name": "Touch'n Motion",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1117787,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/touch_n_motion_forge_1.20.1_1.0.5.jar",
+            "MD5": "f4db3fa8d4fe4fad56a1947ab2202370"
+          }
+        },
+        {
+          "id": "win.demistorm:visual_health:1.20.1-2.0.4@jar",
+          "name": "Visual Health",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1453938,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/visualhealth-forge-1.20.1-2.0.4.jar",
+            "MD5": "7cd4f20663bb07d6d9d55b11a7182857"
+          }
+        },
+        {
+          "id": "de.maxhenkel.voicechat:voicechat:1.20.1-2.6.27@jar",
+          "name": "Simple Voice Chat",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 4941878,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/voicechat-forge-1.20.1-2.6.27.jar",
+            "MD5": "52d2ad80b626159fedad90be8325b0b8"
+          }
+        },
+        {
+          "id": "net.mcreator:waifucraft:3.1.1@jar",
+          "name": "Waifucraft",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 19354243,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/waifucraft-3.1.1-forge-1.20.1.jar",
+            "MD5": "4c5b745e80b513c254cd505a1e3d1af7"
+          }
+        },
+        {
+          "id": "me.srrapero720:waterframes:2.1.20@jar",
+          "name": "WaterFrames",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 254657,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/waterframes-FORGE-mc1.20.1-v2.1.20.jar",
+            "MD5": "05bf118cecf2a9a88cb45c24fe35803a"
+          }
+        },
+        {
+          "id": "org.watermedia.youtube.loaders:watermedia_youtube_plugin:2.1.2@jar",
+          "name": "WaterMedia YT Plugin",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 3830072,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/watermedia_youtube_plugin-2.1.2.jar",
+            "MD5": "5b0ed7502f1d3c0553e6d536d5a74d4a"
+          }
+        },
+        {
+          "id": "org.watermedia.loaders:watermedia:2.1.37@jar",
+          "name": "WaterMedia",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 37046674,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/watermedia-2.1.37.jar",
+            "MD5": "4a09ad3ea22ad258802605b8aa929bbd"
+          }
+        },
+        {
+          "id": "me.srrapero720:watervision:0.1.0-alpha@jar",
+          "name": "WaterVision",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 82079,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/watervision-FG-mc1.20.1-v0.1.0-alpha.jar",
+            "MD5": "c934bcbabeb242ce7da79e3f16d1406c"
+          }
+        },
+        {
+          "id": "com.sk89q:worldedit:7.2.15+6463-5ca4dff@jar",
+          "name": "WorldEdit",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 5825402,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/worldedit-mod-7.2.15.jar",
+            "MD5": "bd0e7cff7896348faab92e43300d0639"
+          }
+        },
+        {
+          "id": "com.worldprotect:worldprotect:1.0.0@jar",
+          "name": "WorldProtect",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 89915,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/worldprotect-1.0.0.jar",
+            "MD5": "c8ebe5daeb8a439b640013be3b37782e"
+          }
+        },
+        {
+          "id": "xaero.minimap:xaerominimap:26.6.0@jar",
+          "name": "Xaero's Minimap",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 2196194,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/xaerominimap-forge-1.20.1-26.6.0.jar",
+            "MD5": "90ad4deb039c88524e63d9a6f361c37d"
+          }
+        },
+        {
+          "id": "dev.isxander.yacl3.platform:yet_another_config_lib_v3:3.6.6+1.20.1-forge@jar",
+          "name": "YetAnotherConfigLib",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1105891,
+            "url": "https://servidoreshost15-bot.github.io/minecraft-mods/servers/EvoGenesisRP-1.20.1/forgemods/required/yet_another_config_lib_v3-3.6.6+1.20.1-forge.jar",
+            "MD5": "2437cb642e24726a83f864e345f24479"
+          }
+        }
+      ]
+    }
+  ]
+}
